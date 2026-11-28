@@ -97,6 +97,7 @@
       var placed = [];
       for (var i = 0; i < pool.length && chosen.length < WORDS_PER_BOARD; i++) {
         var w = pool[(i + outer) % pool.length];
+        if (w.length < 2) continue;
         if (chosen.indexOf(w) !== -1) continue;
         var cells = tryPlace(letters, w);
         if (cells) { chosen.push(w); placed.push({ word: w, cells: cells, found: false }); }
