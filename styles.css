@@ -469,7 +469,10 @@ h1, h2, h3 { margin: 0; line-height: 1.35; letter-spacing: -.02em; }
     width: 100%;
     margin: 0 -16px;
     padding: 2px 16px 8px;
+    flex-wrap: wrap;
+    overflow-x: visible;
   }
+  .site-nav a { padding: 9px 12px; font-size: 15px; }
   .today { padding: 20px; }
   .today-primary { width: 100%; }
   .game-card { padding: 20px; }

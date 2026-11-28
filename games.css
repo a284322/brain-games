@@ -535,7 +535,8 @@
   .quiz-card { padding: 22px 14px 20px; }
   .answer-row { flex-wrap: wrap; }
   .answer-row .btn { flex: 0 0 100%; }
-  .pad { gap: 4px; }
+  .pad { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+  .pad button { aspect-ratio: 1 / 1; font-size: 22px; }
   .sudoku-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .word-grid { padding: 5px; gap: 2px; }
 }
