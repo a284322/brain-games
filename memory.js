@@ -268,7 +268,7 @@
       nums.miss += 1;
       el.nMiss.textContent = String(nums.miss);
       el.nFeedback.className = 'feedback no';
-      el.nFeedback.textContent = '지금은 ' + nums.expected + '을(를) 누를 차례입니다.';
+      el.nFeedback.textContent = '다음은 ' + nums.expected + '입니다. 차례대로 눌러 주세요.';
       setTimeout(function () {
         if (nums.expected <= 25) {
           el.nFeedback.className = 'feedback';
@@ -307,6 +307,8 @@
     var isCards = mode === 'cards';
     el.panelCards.hidden = !isCards;
     el.panelNumbers.hidden = isCards;
+    el.banner.hidden = true;
+    el.banner.innerHTML = '';
     if (isCards) cardTimerGuard();
     else highlightNext();
   }
