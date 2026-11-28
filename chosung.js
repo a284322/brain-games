@@ -238,7 +238,7 @@
       return;
     }
     el.catLabel.textContent = state.cat + ' · ' + item.a.replace(/\s/g, '').length + '글자';
-    el.chosung.textContent = toChosung(item.draw || item.a);
+    el.chosung.textContent = toChosung(item.a);
     el.hint.textContent = item.q;
     el.input.value = '';
     el.input.disabled = false;
@@ -255,7 +255,7 @@
   function giveHint() {
     var item = current();
     if (!item || state.answered) return;
-    var answer = (item.draw || item.a);
+    var answer = (item.a);
     state.hintLevel += 1;
     el.feedback.className = 'feedback reveal';
     if (state.hintLevel === 1) {
