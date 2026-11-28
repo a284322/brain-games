@@ -243,6 +243,10 @@
     el.err.textContent = String(Object.keys(conflicts).length);
   }
 
+  function josa(n) {
+    return [2, 4, 5, 9].indexOf(n) !== -1 ? '를' : '을';
+  }
+
   function startTimer() {
     if (S.started) return;
     S.started = true;
@@ -365,7 +369,7 @@
     S.hints += 1;
     el.hints.textContent = String(S.hints);
     el.feedback.className = 'feedback reveal';
-    el.feedback.textContent = '힌트로 ' + S.solution[i] + '을(를) 채웠습니다.';
+    el.feedback.textContent = '힌트로 ' + S.solution[i] + josa(S.solution[i]) + ' 채웠습니다.';
     render();
     checkSolved();
   }
