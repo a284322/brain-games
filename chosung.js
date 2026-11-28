@@ -263,7 +263,7 @@
       el.hintBtn.textContent = '힌트 한 번 더';
     } else if (state.hintLevel === 2) {
       var half = Math.max(1, Math.ceil(answer.length / 2));
-      el.feedback.textContent = '앞부분은 「' + answer.slice(0, half) + '」입니다.';
+      el.feedback.textContent = '앞부분은 「' + answer.slice(0, half).trim() + '」입니다.';
       el.hintBtn.textContent = '힌트 다 봤어요';
       el.hintBtn.disabled = true;
     }
@@ -309,7 +309,7 @@
     state.answered = true;
     state.streak = 0;
     el.feedback.className = 'feedback reveal';
-    el.feedback.innerHTML = '정답은 <b>' + item.a + '</b>입니다. 다음에 다시 만나면 기억하실 거예요.';
+    el.feedback.innerHTML = '정답은 「' + item.a + '」입니다. 다음에 다시 만나면 기억하실 거예요.';
     el.check.disabled = true;
     el.hintBtn.disabled = true;
     el.show.disabled = true;

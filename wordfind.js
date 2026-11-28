@@ -272,7 +272,7 @@
       b.setAttribute('aria-pressed', b.getAttribute('data-theme') === theme ? 'true' : 'false');
     });
     buildBoard(theme);
-    state.total.textContent = state.words.length;
+    el.total.textContent = state.words.length;
     drawGrid();
     drawList();
   }
