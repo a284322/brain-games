@@ -524,3 +524,26 @@ h1, h2, h3 { margin: 0; line-height: 1.35; letter-spacing: -.02em; }
   .cross-promo-inner { padding: 18px; }
   .cross-promo-btn { width: 100%; justify-content: center; }
 }
+
+/* ---------- 헤더 바로가기(계산기 사이트) ---------- */
+.header-jump {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 10px;
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: var(--terra);
+  color: #fff !important;
+  font-size: 15px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.header-jump:hover { background: var(--terra-dark); text-decoration: none; }
+@media (max-width: 640px) {
+  .header-jump { margin-left: 6px; padding: 8px 12px; font-size: 13.5px; gap: 3px; }
+}
+@media (max-width: 380px) {
+  .header-jump span[aria-hidden] { display: none; }
+}
