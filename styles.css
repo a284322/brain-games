@@ -481,3 +481,46 @@ h1, h2, h3 { margin: 0; line-height: 1.35; letter-spacing: -.02em; }
   .guide-table td:first-child, .guide-table th { white-space: normal; }
   .footer-top { flex-direction: column; }
 }
+
+/* ---------- 계산기 사이트로 건너가는 안내 ---------- */
+.cross-promo { margin: 12px 0 28px; }
+.cross-promo-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 22px;
+  border-radius: var(--radius);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-soft);
+}
+.cross-promo-title { margin: 0 0 4px; font-size: 18px; font-weight: 800; color: var(--ink); }
+.cross-promo-desc { margin: 0; font-size: 15.5px; color: var(--muted); max-width: 56ch; }
+.cross-promo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  padding: 13px 20px;
+  border-radius: var(--radius-sm);
+  background: var(--terra);
+  color: #fff !important;
+  font-weight: 800;
+  font-size: 16px;
+}
+.cross-promo-btn:hover { background: var(--terra-dark); text-decoration: none; }
+
+/* 메뉴에서 계산기 사이트로 가는 항목은 색으로 구분 */
+.site-nav a[href^="https://tools.niceluckydays.com"] {
+  background: var(--terra-soft);
+  color: var(--terra-dark);
+  font-weight: 700;
+}
+.site-nav a[href^="https://tools.niceluckydays.com"]:hover { background: #f0d5c4; }
+
+@media (max-width: 560px) {
+  .cross-promo-inner { padding: 18px; }
+  .cross-promo-btn { width: 100%; justify-content: center; }
+}
