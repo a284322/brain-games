@@ -483,7 +483,7 @@ h1, h2, h3 { margin: 0; line-height: 1.35; letter-spacing: -.02em; }
 }
 
 /* ---------- 계산기 사이트로 건너가는 안내 ---------- */
-.cross-promo { margin: 12px 0 28px; }
+.cross-promo { margin: 12px 0 28px; padding: 0 16px; }
 .cross-promo-inner {
   display: flex;
   align-items: center;
@@ -542,7 +542,7 @@ h1, h2, h3 { margin: 0; line-height: 1.35; letter-spacing: -.02em; }
 }
 .header-jump:hover { background: var(--terra-dark); text-decoration: none; }
 @media (max-width: 640px) {
-  .header-jump { margin-left: 6px; padding: 8px 12px; font-size: 13.5px; gap: 3px; }
+  .header-jump { margin-left: auto; padding: 8px 12px; font-size: 13.5px; gap: 3px; }
 }
 @media (max-width: 380px) {
   .header-jump span[aria-hidden] { display: none; }
